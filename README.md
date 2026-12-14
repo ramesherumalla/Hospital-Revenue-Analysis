@@ -1,4 +1,4 @@
-# 🏥 Hospital OPD Revenue Analysis | Excel & Power BI
+# 🏥 Hospital Revenue Analysis | Excel & Power BI
 
 ## 📌 Project Overview
 
